@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecallFlow Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for RecallFlow</h1>
+  <p><strong>Effective Date:</strong> December 23, 2026</p>
+  <p>RecallFlow ("we", "our", or "the app") is operated by Mohamed Shah. This Privacy Policy explains how we collect, use, store, and delete your information when you use the RecallFlow mobile application.</p>
+
+  <h2>1. Information We Collect</h2>
+  <ul>
+    <li><strong>Account Information:</strong> Email address and a unique user ID created through Supabase Authentication.</li>
+    <li><strong>Audio Recordings:</strong> Voice recordings ("blurts") recorded inside the app when you tap Record Blurt (up to 120 seconds / 10 MB per upload).</li>
+    <li><strong>User-Generated Study Content:</strong> Topic titles, reference notes, transcripts generated from your audio, flashcards, and spaced-repetition review ratings.</li>
+  </ul>
+
+  <h2>2. How We Process and Share Your Data</h2>
+  <p>We do not sell your personal data. To provide core app functionality, data is transmitted securely over HTTPS/TLS to the following service providers acting on our behalf:</p>
+  <ul>
+    <li><strong>Render:</strong> Hosts our FastAPI backend API (<code>recallflow-api.onrender.com</code>) that receives audio uploads and study notes.</li>
+    <li><strong>Groq (Whisper):</strong> Transcribes your uploaded audio recordings into text.</li>
+    <li><strong>Google Gemini:</strong> Analyzes your transcript and reference notes to generate flashcards and hints.</li>
+    <li><strong>Supabase:</strong> Handles user authentication and stores your decks, blurts, and flashcards with Row Level Security enabled.</li>
+  </ul>
+
+  <h2>3. Security</h2>
+  <p>All data transmitted between the RecallFlow app, our backend server, and third-party AI/database providers is encrypted in transit using HTTPS/TLS.</p>
+
+  <h2 id="delete-account">4. Account and Data Deletion</h2>
+  <p>You can permanently delete your account and all associated data (decks, blurts, and flashcards) at any time in either of two ways:</p>
+  <ul>
+    <li><strong>In-App:</strong> Open RecallFlow, tap the trash/delete icon (<em>Delete Account</em>) in the top bar, and confirm. This immediately deletes all your data and authentication account.</li>
+    <li><strong>By Email Request:</strong> Email <strong>mohamed.shah@psm.mv</strong> from the email address registered to your RecallFlow account with the subject line <code>Delete RecallFlow Account</code>. We will delete your account and data within 7 days.</li>
+  </ul>
+
+  <h2>5. Contact Us</h2>
+  <p>If you have questions about this Privacy Policy, contact: <strong>mohamed.shah@psm.mv</strong></p>
+</body>
+</html>
